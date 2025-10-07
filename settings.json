@@ -1,0 +1,110 @@
+{
+  "git.autofetch": true,
+  "terminal.integrated.fontFamily": "MesloLGS NF",
+  "editor.fontFamily": "'Cascadia Code'",
+  "editor.fontLigatures": true,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "explorer.confirmDelete": false,
+  "git.enableSmartCommit": true,
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.accessibilitySupport": "off",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "javascript.format.insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnPaste": true,
+  "typescript.format.enable": false,
+  "javascript.format.enable": false,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "[glsl]": {
+    "editor.defaultFormatter": "raczzalan.webgl-glsl-editor"
+  },
+  "editor.stickyScroll.enabled": true,
+  "editor.inlineSuggest.enabled": true,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": true,
+    "scminput": false,
+    "yaml": false,
+    "css": true
+  },
+  "explorer.confirmDragAndDrop": false,
+  "solidity.compileUsingRemoteVersion": "v0.8.22+commit.4fc1097e",
+  "totalTypeScript.hideAllTips": false,
+  "totalTypeScript.hideBasicTips": false,
+  "totalTypeScript.hiddenTips": [
+    "typing-function-parameters",
+    "as-assertion",
+    "literal-type",
+    "basic-types",
+    "ts-object-type",
+    "optional-object-property",
+    "type-alias-declaration",
+    "array-type",
+    "union-type",
+    "variable-type-annotation",
+    "non-null-expression",
+    "interface-declaration",
+    "undefined-keyword",
+    "null-keyword",
+    "passing-generics-to-types",
+    "partial-utility-type",
+    "returntype-utility-type",
+    "typeof",
+    "keyof",
+    "any-type",
+    "in-operator-narrowing"
+  ],
+  "[python]": {
+    "editor.formatOnType": true
+  },
+  "explorer.compactFolders": false,
+  "[prisma]": {
+    "editor.defaultFormatter": "Prisma.prisma"
+  },
+  "[solidity]": {
+    "editor.defaultFormatter": "NomicFoundation.hardhat-solidity"
+  },
+  "git.mergeEditor": true,
+  "solidity.remappings": [
+    { "solidity.packageDefaultDependenciesDirectory": ["node_modules", "lib"] }
+  ],
+  "prettier.resolveGlobalModules": true,
+  "solidity.telemetry": true,
+  "solidity.packageDefaultDependenciesContractsDirectory": "src",
+  "solidity.packageDefaultDependenciesDirectory": "lib",
+  "solidity.formatter": "forge",
+  "solidity.solhintRules": {
+    "extends": "solhint:default",
+    "plugins": ["prettier"],
+    "rules": {
+      "prettier/prettier": "error"
+    }
+  },
+  "editor.formatOnSave": true,
+  "workbench.sideBar.location": "right",
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.showSlider": "always",
+  "prisma.showPrismaDataPlatformNotification": false,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "files.associations": {
+    "*.tsx": "typescriptreact"
+  },
+  "files.exclude": {
+    "**/.git": false
+  },
+  "typescript.tsserver.log": "off"
+}
